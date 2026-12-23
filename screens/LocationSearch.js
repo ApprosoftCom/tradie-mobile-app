@@ -91,7 +91,7 @@ const LocationSearch = ({ navigation, route }) => {
                             }
                         }}
                         query={{
-                            key: 'AIzaSyAGfY5HT9aJ8Z9-xwxYMW5PknodTNYazvw',
+                            key: 'AIz.....',
                             language: 'en',
                             components: 'country:uk',
                         }}
